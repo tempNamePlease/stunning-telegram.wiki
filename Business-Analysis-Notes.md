@@ -1,6 +1,6 @@
 # Business Requirements Specification (BRS) 
 A BRS is a document that outlines the total scope of a project including it's requirements, purpose, and scope.
-
+# [Business Analysis Notes](https://github.com/tempNamePlease/stunning-telegram/blob/755d4567ecd8d44d291c08ca9fd0ffdce44fb7b8/Business%20Analysis.md)
 # Reading Notes
 * ## [SWEBOKwiki](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
      * [Notes](https://www.notion.so/SWEBOKwiki-92d77e936c4c422b8b7647ab3de0489b)
@@ -25,6 +25,8 @@ A BRS is a document that outlines the total scope of a project including it's re
 
 * ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
      * [Notes](https://www.notion.so/Software-Requirements-Weigers-book-Ch-5-feffd7609dd74cfb8c23239d8832c8c7)
+
+
 
  # My Business Analysis
 * _Describe what you did to prepare to create the BRS_
