@@ -30,6 +30,7 @@ A BRS is a document that outlines the total scope of a project including it's re
 
  # My Business Analysis
 * _Describe what you did to prepare to create the BRS_
+     * We haven't done this yet right? So we have to come back later and finish it?
 
 I have the skills to clearly define what my roadblocks are and what I need to learn or research before collection information. This allows me to be efficient in the way I work and produce a better outcome on a shorter timeframe.
 
