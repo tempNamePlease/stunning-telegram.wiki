@@ -60,7 +60,9 @@ Risk
 
 Rationale
 
+Difficulty
 
+Type
 
 # Sample Requirement Statement
 
