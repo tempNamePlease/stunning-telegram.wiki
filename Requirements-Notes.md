@@ -81,14 +81,37 @@ Human Factors Requirements
 
 # Sample Requirement Statement
 
+When the alarm signal is received the system shall beep through it's speakers until it receives a stopping signal. 
+
 ## Characteristics of this individual requirement
 
+Necessary - a clock needs to make noise to wake you until you are awake enough to shut it off.
+
+Appropriate - The requirement doesn't not go into how these signals are received or sent just that they need to operate based on these states.
+
+Unambiguous - There's no verbiage that's unbounded.
+
+Complete - This covers all there is to sounding an alarm.
+
+Singular - only covers what there is to sounding an alarm, not how to set or how to make buttons.
+
+Feasible - It's an alarm clock, there's not much risk.
+
+Verifiable - I can show this to a customer
+
+Correct - the requirement is true
+
+Conforming - The requirement does follow an approved standard template from 29148-2018 5.2.4 Figure 1
+
 ## Requirements language criteria
+
+alarm-1; Priority: Medium; When the alarm signal is received the system shall beep through it's speakers until it receives a stopping signal. 
 
 ## Requirements attributes
 
 **Identification**
-
+alarm-1; When the alarm signal is received the system shall beep through it's speakers until it receives a stopping signal.
 **Stakeholder Priority**
-
+alarm-1; Priority: Medium; When the alarm signal is received the system shall beep through it's speakers until it receives a stopping signal. 
 **Type**
+product requirement. This is defining what is needed from the software. There is nothing In this requirement that defines how the product should be made.
