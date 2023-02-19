@@ -46,7 +46,7 @@ Conforming - follow an approved standard template
 
 To make requirements analysis easier we should include descriptive attributes to assist in finding other relevant requirements to better mange them ass a whole. 
 
-examples of requirements attributes:
+**examples of requirements attributes:**
 
 Identification
 
@@ -63,6 +63,21 @@ Rationale
 Difficulty
 
 Type
+
+**examples of the requirements type attribute:**
+
+Functional/Performance
+
+Interface
+
+Process Requirements
+
+Quality (Non-Functional) Requirements
+
+Usability/Quality-in-Use Requirements
+
+Human Factors Requirements
+
 
 # Sample Requirement Statement
 
