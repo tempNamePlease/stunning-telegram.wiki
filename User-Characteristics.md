@@ -5,7 +5,7 @@
 - Developer - Has a significant impact on the development of features and deployment of the product because they make it.
 - User
     - Free user - they will most likely be our primary type of user and will have a lot of sway in feature development as they will most likely have a lot of feedback.
-    - Pain user - In a world where someone would pay for this, This kind of user would have accesses to newer more beta feature and will have the ability to give more fine details as feedback.
+    - Paid user - In a world where someone would pay for this, This kind of user would have accesses to newer more beta feature and will have the ability to give more fine details as feedback.
 
 ## **User Characteristics**
 
